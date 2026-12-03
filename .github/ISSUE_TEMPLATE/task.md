@@ -9,13 +9,19 @@ type: Task
 
 ## Why
 
-## Work
+## What to do
 
-<!-- What to do, naming the files, pages, settings or systems it touches, and any access it needs beyond the repository (Azure, a client's system) and who has it. -->
+<!-- Name the files, pages, settings or systems it touches, and any access it needs beyond the repository (Azure, a client's system) and who has it. -->
 
 ## Done when
 
 - [ ]
+
+## Subtasks
+
+- [ ]
+
+<!-- Optional: a checklist of small steps. Make a sub-issue instead only for a piece big enough for its own pull request or owner. Delete this section if there are none. -->
 
 ## Notes
 

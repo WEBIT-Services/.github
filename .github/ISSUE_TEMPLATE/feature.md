@@ -25,9 +25,15 @@ type: Feature
 
 <!-- Each one something a tester can check. -->
 
+## Subtasks
+
+- [ ]
+
+<!-- Optional: a checklist of small steps. Make a sub-issue instead only for a piece big enough for its own pull request or owner. Delete this section if there are none. -->
+
 ## Decisions needed
 
-<!-- Anything that must be decided before work starts, and who decides it. Write "None" if nothing. -->
+<!-- Anything that must be decided before work starts, and who decides it. Write "None" if nothing. Until this says "None", the issue is not ready: it stays out of To do (Planned), In progress and every column after them. -->
 
 ## Notes
 
