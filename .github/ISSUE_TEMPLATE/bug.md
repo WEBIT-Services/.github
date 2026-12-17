@@ -28,4 +28,4 @@ type: Bug
 
 ## Notes
 
-<!-- Where this came from (a person and date, a help desk ticket, a review), any workaround, related issues and Jira keys. A developer adds a "Cause and fix" section above Acceptance criteria once the cause is verified in the code. -->
+<!-- Where this came from (a person and date, a help desk ticket, a review), any workaround, related issues. A developer adds a "Cause and fix" section above Acceptance criteria once the cause is verified in the code. -->
