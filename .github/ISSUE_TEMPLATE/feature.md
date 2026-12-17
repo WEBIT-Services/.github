@@ -37,4 +37,4 @@ type: Feature
 
 ## Notes
 
-<!-- Where this came from (a person and date, a help desk ticket, a meeting), related issues and Jira keys. -->
+<!-- Where this came from (a person and date, a help desk ticket, a meeting), related issues. -->

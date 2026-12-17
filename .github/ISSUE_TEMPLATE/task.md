@@ -25,4 +25,4 @@ type: Task
 
 ## Notes
 
-<!-- Where this came from, related issues and Jira keys. -->
+<!-- Where this came from, related issues. -->
